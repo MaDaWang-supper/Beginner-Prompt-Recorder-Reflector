@@ -244,10 +244,7 @@ pyinstaller --onefile --windowed --name "提示词优化工具" main.py
 
 ---
 
-## 联系方式
 
-- **GitHub**: [yourusername](https://github.com/yourusername)
-- **Email**: your.email@example.com
 
 ---
 
